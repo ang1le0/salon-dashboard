@@ -1,0 +1,900 @@
+/* ========== RESET ========== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Tajawal", system-ui, sans-serif;
+}
+
+body {
+  background: #f6f7fb;
+  color: #333;
+  direction: rtl;
+}
+
+/* ========== DASHBOARD ========== */
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #2d2d2d;
+}
+
+/* ========== CARDS ========== */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #ffffff, #e9e4e4);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(226, 218, 218, 0.08);
+}
+
+.stat-card p {
+  font-size: 32px;
+  font-weight: bold;
+  color: #5f0486;
+}
+
+/* ========== BUTTONS ========== */
+button {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.add-btn {
+  background: #7b75e5;
+  color: #fff;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: #fff;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* ========== BOOKING BOX ========== */
+.booking-box {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04);
+}
+
+.booking-box h4 {
+  margin-bottom: 15px;
+}
+
+/* ========== SERVICES CHECKBOX ========== */
+.service-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.service-check input {
+  accent-color: #4f46e5;
+}
+
+/* ========== SELECTED SERVICES ========== */
+.selected-services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.service-tag {
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.service-tag button {
+  background: none;
+  color: #4338ca;
+  font-size: 16px;
+}
+
+/* ========== INPUTS ========== */
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #4f46e5;
+}
+
+/* ========== TABLE ========== */
+table {
+  width: 100%;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-top: 25px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background: #4f46e5;
+  color: #fff;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+
+/* ========== STATUS ========== */
+.status-active {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.status-inactive {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+/* ========== MODAL ========== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 25px;
+  width: 90%;
+  max-width: 420px;
+  border-radius: 18px;
+  animation: scaleIn 0.3s ease;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.modal-box h3 {
+  margin-bottom: 15px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* ========== SUCCESS MESSAGE ========== */
+.success-msg {
+  margin-top: 15px;
+  background: #dcfce7;
+  color: #166534;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+}
+body{
+  direction: rtl;
+}
+
+.Sheader {
+  width: 100vw;
+  height: 120px;
+  background: linear-gradient(90deg, #ffffff, #fcfbfc);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  box-sizing: border-box;
+}
+
+.Logo-img {
+  height: 190px;
+  object-fit: contain;
+}
+
+
+.Ssidebar {
+  width: 260px;
+  height: calc(100vh - 80px);
+  background: linear-gradient(180deg, #ffffff, #9d81ad);
+  padding: 20px 15px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.close-btn {
+  align-self: flex-end;
+
+  background: linear-gradient(135deg, #ffffff, #b469ea);
+  color: rgb(53, 3, 67);
+
+  border: none;
+  border-radius: 50%;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+  cursor: pointer;
+
+  box-shadow: 0 6px 15px rgba(123, 44, 191, 0.35);
+  transition: all 0.3s ease;
+
+  margin-bottom: 20px;
+}
+
+.Slist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.Slist li {
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 16px;
+  color: #5a2d82;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.Slist li:hover {
+  background: white;
+  transform: translateX(-5px);
+}
+
+.Slist a {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.Layout {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f2e8f5,#9d81ad );
+}
+
+.Layout-body {
+  display: flex;
+  align-items: flex-start;
+}
+
+/* المحتوى */
+.Scontent {
+  flex: 1;
+  padding: 30px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  color: #280332;
+}
+
+/* الكرت الداخلي */
+.Scontent > * {
+  width: 100%;
+  max-width: 900px;
+  background: rgb(255, 255, 255);
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(162, 88, 159, 0.08);
+  
+}
+
+/* العنوان */
+.Scontent h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 26px;
+  color: #684691;
+  text-align: center;
+}
+
+/* زر إضافة */
+.add-btn {
+  background: #542f7c;
+  color: rgb(254, 248, 255);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.add-btn:hover {
+  background: #59308a;
+}
+
+/* الفورم */
+.product-form {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+  border-radius: 28px;
+ 
+}
+
+.product-form input,
+.product-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #fcf9f9;
+  min-width: 150px;
+}
+
+/* أزرار الفورم */
+.save-btn {
+  background: #d3b0e8;
+  color: rgb(29, 3, 3);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #bdc3c7;
+  color: #3b043b;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* الجدول */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+thead {
+  background: #a577c8;
+  
+}
+
+th, td {
+  padding: 14px;
+  text-align: center;
+}
+
+tbody tr {
+  border-bottom: 1px solid #d1b0d4;
+}
+
+/* الحالة */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+
+}
+
+.status.active {
+  background: #e9f9ef;
+  color: #1a693b;
+}
+
+.status.inactive {
+  background: #e6c1c1;
+  color: #a32b13;
+}
+
+/* أزرار الجدول */
+.toggle-btn {
+  background: #7851a7;
+  color: rgb(253, 251, 251);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 6px; 
+}
+
+.delete-btn {
+  background: #c13121;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.toggle-btn:hover {
+  background: #613b89;
+}
+
+.delete-btn:hover{
+  background: #7a160b;
+}
+
+/* ================= LOGIN PAGE ================= */
+
+.login-page {
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(180deg, #f2e8f5, #9d81ad);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 360px;
+  background: white;
+  border-radius: 25px;
+  padding: 35px 30px;
+  box-shadow: 0 15px 40px rgba(150, 80, 160, 0.15);
+  text-align:
+center;
+}
+
+.login-card h2 {
+  margin-bottom: 25px;
+  color: #684691;
+  font-size: 26px;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #c09ed4;
+  font-size: 14px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: #a577c8;
+}
+
+.password-wrapper {
+  position: relative;
+  
+}
+
+.show-pass-btn {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #ffffff;        
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  opacity: 0.8;
+}
+.show-pass-btn:hover {
+  opacity: 1;
+}
+.show-pass-btn svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 14px;
+  background: #a577c8;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #874fb1;
+}
+
+.login-footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #8e61ae;
+}
+
+.error-text{
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #f6eaf7;
+  color: #5d0c9a;
+  font-size: 13px;
+  border: 1px solid #e3cfea;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-box {
+  background: #fff;
+  width: 380px;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  text-align: right;
+}
+
+.modal-box h3 {
+  margin-bottom: 15px;
+  color: #684691;
+}
+
+.modal-box input,
+.modal-box select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.modal-actions button {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.modal-actions button:first-child {
+  background: #a577c8;
+  color: white;
+}
+
+.modal-actions button:last-child {
+  background: #3c3636;
+}
+
+/* زر تغيير الحالة */
+table button:first-child {
+  background: #7e4fa3;   /* بنفسجي غامق */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+
+table button:first-child:hover {
+  opacity: 0.9;
+}
+
+/* زر الحذف */
+table button:last-child {
+  background: #e05555;   /* أحمر ناعم */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+table button:last-child:hover {
+  opacity: 0.9;
+}
+
+.status-active {
+  background: #e6f6ee;   /* أخضر فاتح */
+  color: #2f8f5b;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-inactive {
+  background: #fdeaea;   /* أحمر ناعم */
+  color: #c94a4a;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.booking-box {
+  background: #faf7fc;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.service-check {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.selected-services {
+  margin-top: 10px;
+}
+
+.service-tag {
+  display: inline-flex;
+  align-items: center;
+  background: #f3edf7;
+  color: #684691;
+  border-radius: 14px;
+  padding: 6px 10px;
+  margin: 4px;
+  font-size: 13px;
+}
+
+.service-tag button {
+  background: none;
+  border: none;
+  margin-right: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #a94fa3;
+}
+
+.success-msg {
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #e6f6ee;
+  color: #2f8f5b;
+}
+
+.add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+/* ===== Cards Container ===== */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* ===== Stat Card ===== */
+.stat-card {
+  background: #ffffff;
+  width: 220px;
+  padding: 22px;
+  border-radius: 18
+  px;
+  text-align: center;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card h3 {
+  font-size: 15px;
+  color: #9a5f85;
+  margin-bottom: 10px;
+}
+
+.stat-value {
+  font-size: 34px;
+  font-weight: bold;
+  color: #5a2c4d;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat-card {
+    width: 90%;
+  }
+}
+
+.search-page {
+  padding: 40px;
+  text-align: center;
+}
+
+.search-page h2 {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 320px;
+  max-width: 90%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #1f1f1f;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.loading,
+.no-results {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  background: #f3f3f3;
+  border-radius: 18px;
+  padding: 16px;
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 10px;
+}
+
+.product-card h4 {
+  font-size: 15px;
+  margin: 6px 0;
+}
+
+.brand {
+  font-size: 13px;
+  color: #666;
+}
+
+.price {
+  font-weight: bold;
+  margin: 6px 0;
+}
+
+.type {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.open-btn {
+  align-self: flex-end;
+
+  background: linear-gradient(135deg, #ffffff, #b469ea);
+  color: rgb(53, 3, 67);
+
+  border: none;
+  border-radius: 50%;
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+  cursor: pointer;
+
+  box-shadow: 0 6px 15px rgba(123, 44, 191, 0.35);
+  transition: all 0.3s ease;
+
+  margin-bottom: 20px;
+}
